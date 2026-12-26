@@ -1,6 +1,6 @@
 // Aumentare il numero di versione quando cambiano i file dell'app.
 const PREFIX = 'benessere-pwa-' + self.registration.scope + '-';
-const CACHE = PREFIX + 'v1';
+const CACHE = PREFIX + 'v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'].map(p => new URL(p, self.registration.scope).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
